@@ -1,0 +1,109 @@
+:root {
+    --primary: #ff4b7d;
+    --dark-pink: #ff2e63;
+    --glass: rgba(255, 255, 255, 0.25);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    background: linear-gradient(45deg, #ff9a9e 0%, #fecfef 100%);
+    background-attachment: fixed;
+    font-family: 'Poppins', sans-serif;
+    color: #4a4a4a;
+    text-align: center;
+    overflow-x: hidden;
+    padding-bottom: 50px;
+}
+/* মোবাইল ফোনের জন্য বিশেষ অ্যাডজাস্টমেন্ট */
+@media (max-width: 480px) {
+    .title {
+        font-size: 2.2rem; /* ফোনের জন্য টাইটেল একটু ছোট করা */
+    }
+    
+    h2 {
+        font-size: 2rem;
+    }
+
+    .glass-card {
+        padding: 25px 15px; /* ছোট স্ক্রিনে প্যাডিং কমানো */
+        margin: 20px auto;
+    }
+
+    .countdown div {
+        font-size: 1.4rem; /* সময় দেখার টেক্সট ফোনের জন্য মানানসই করা */
+    }
+
+    .main-btn, .yes, .no {
+        padding: 12px 25px;
+        font-size: 1rem;
+    }
+}
+
+.glass-card {
+    background: var(--glass);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 25px;
+    padding: 40px 20px;
+    margin: 40px auto;
+    max-width: 600px;
+    width: 90%;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+h2 { font-family: 'Dancing Script', cursive; font-size: 2.8rem; color: var(--dark-pink); margin-bottom: 20px; }
+
+.hidden { display: none; opacity: 0; transform: translateY(20px); }
+.show { animation: fadeInUp 1s forwards; display: block; }
+
+@keyframes fadeInUp {
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Gallery Hover Effect */
+.gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; }
+.gallery img {
+    width: 100%; border-radius: 15px; border: 4px solid white;
+    transition: 0.5s ease; cursor: pointer;
+}
+.gallery img:hover { transform: scale(1.08) rotate(-2deg); box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
+
+/* Buttons */
+.main-btn, .yes, .no {
+    padding: 15px 35px; border-radius: 50px; border: none;
+    font-size: 1.1rem; font-weight: 600; cursor: pointer; transition: 0.3s;
+}
+.main-btn { background: var(--dark-pink); color: white; margin-top: 20px; box-shadow: 0 5px 15px rgba(255, 46, 99, 0.4); }
+.yes { background: #4CAF50; color: white; margin-right: 10px; }
+.no { background: var(--dark-pink); color: white; transition: 0.1s ease-out; }
+
+/* Countdown Labels */
+.countdown div { font-size: 2rem; color: var(--dark-pink); font-weight: bold; }
+.countdown span { font-size: 1.2rem; color: #666; font-weight: 400; }
+
+/* Hearts */
+#hearts span { position: fixed; bottom: -10vh; font-size: 20px; animation: float 6s linear infinite; z-index: -1; }
+@keyframes float { to { transform: translateY(-120vh) rotate(360deg); opacity: 0; } }
+
+/* Music Floating Button */
+.music-control {
+    position: fixed; top: 20px; right: 20px; background: white;
+    width: 45px; height: 45px; border-radius: 50%; display: flex;
+    align-items: center; justify-content: center; cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); z-index: 1000;
+}
+.image-container {
+    width: 100%;
+    margin: 20px 0;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.hero-img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}

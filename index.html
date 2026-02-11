@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Love Story ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+    <div id="hearts"></div>
+
+    <div class="music-control" onclick="toggleMusic()">
+        <span id="music-icon">🎵</span>
+    </div>
+
+    <section class="hero glass-card" id="hero">
+        <h1 class="title">To My Babe 💕</h1>
+        <div class="image-container">
+            <img src="image/cat-hug.jpg" class="hero-img"> 
+        </div>
+        <p class="subtitle">Every moment with you feels like magic.</p>
+        <button class="main-btn" onclick="startExperience()">Unlock Our Story ✨</button>
+    </section>
+
+    <section class="story glass-card hidden" id="story">
+        <h2>Our Love Story 💖</h2>
+        <p class="letter" id="typeText"></p>
+    </section>
+
+    <section class="gallery-section glass-card hidden" id="gallery">
+        <h2>Our Memories 📸</h2>
+        <div class="gallery">
+            <img src="image/WhatsApp Image 2026-02-11 at 8.05.16 PM.jpeg" alt="Memory 1">
+            <img src="image/WhatsApp Image 2026-02-11 at 8.05.17 PM.jpeg" alt="Memory 2">
+            <img src="image/WhatsApp Image 2026-02-11 at 8.05.18 PM.jpeg" alt="Memory 3">
+            <img src="image/WhatsApp Image 2026-02-11 at 8.05.19 PM.jpeg" alt="Memory 4">
+        </div>
+    </section>
+
+    <section class="count-section glass-card hidden" id="count">
+        <h2>We Have Been Together ⏳</h2>
+        <div class="countdown" id="countdown"></div>
+    </section>
+
+    <section class="final glass-card hidden" id="final">
+        <h2>Will You Always Be Mine? 💍</h2>
+        <div class="buttons">
+            <button class="yes" onclick="showLove()">YES ❤️</button>
+            <button class="no" onmouseover="moveNo(this)">NO 😜</button>
+        </div>
+    </section>
+
+    <audio id="music" loop>
+        <source src="music/alex-productions-valetinex27s-day-190767.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
